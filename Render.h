@@ -5,7 +5,7 @@ class Render {
         virtual void Draw(std::shared_ptr<Document> docs);
 };
 
-class LogTsIntoConsole: public Render{
+class LogTsIntoConsole: public Render {
     public:
         void Draw(std::shared_ptr<Document> docs) override {
             std::cout << "rendering the document" << std::endl;

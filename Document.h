@@ -29,6 +29,10 @@ class Document {
             std::cout << "shape removed" << std::endl;
         }
 
+        void MoveShape(int index, int x, int y) {
+            std::cout << "shape number " << index << " to (" << x << ", " << y << ")" << std::endl;
+        }
+
         std::vector< std::shared_ptr<Shapes> > GetShapeList() {
             return ShapesList;
         }
